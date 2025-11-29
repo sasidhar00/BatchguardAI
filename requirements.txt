@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+ollama
+langchain
+faiss-cpu
+sentence-transformers
+python-multipart
